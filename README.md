@@ -7,7 +7,7 @@
 <br>
 
 <p align="center">
-  <img src="profile-3d-contrib/profile-night-green.svg" width="60%" alt="SahanaSant's 3D contribution graph" />
+  <img src="profile-3d-contrib/profile-night-green.svg" width="65%" alt="SahanaSant's 3D contribution graph" />
 </p>
 
 <p align="center">
