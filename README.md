@@ -2,6 +2,8 @@
   <img src="sources/welcome.svg" width="520" alt="Hi, I’m Sahana! Welcome to my profile :3" />
 </p>
 
+<br><br>
+
 <p align="center">
   <a href="https://github.com/stats-organization/github-stats-extended">
     <img width="300" height="125" src="https://github-stats-extended.vercel.app/api?username=SahanaSant&show_icons=true&rank_icon=github&bg_color=14201a&title_color=a3c9a8&icon_color=7fb685&text_color=d6e2d3&ring_color=8fbc8f&hide_border=true" alt="SahanaSant's GitHub stats" />
