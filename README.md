@@ -4,7 +4,7 @@
   <img src="sources/welcome.svg" width="520" alt="Hi, I’m Sahana! Welcome to my profile :3" />
 </p>
 
-<br><br>
+<br>
 
 <p align="center">
   <img src="profile-3d-contrib/profile-night-green.svg" width="60%" alt="SahanaSant's 3D contribution graph" />
