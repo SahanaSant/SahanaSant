@@ -19,7 +19,7 @@
   </a>
 </p>
 
-<img src="sources/caterpillar.png" width="400" align="left" />
+<img src="sources/caterpillar.svg" width="400" align="left" />
 
 <br><br>
 
