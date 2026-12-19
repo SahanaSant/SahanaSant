@@ -1,7 +1,7 @@
 
 <br><br>
 <p align="center">
-  <img src="sources/welcome.svg" width="920" alt="Hi, I’m Sahana! Welcome to my profile :3" />
+  <img src="sources/welcome.svg" width="520" alt="Hi, I’m Sahana! Welcome to my profile :3" />
 </p>
 
 <br>
