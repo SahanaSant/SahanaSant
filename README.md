@@ -8,17 +8,15 @@
 
 <p align="center">
   <a href="https://github.com/stats-organization/github-stats-extended">
-    <img width="300" height="125" src="https://github-stats-extended.vercel.app/api?username=SahanaSant&show_icons=true&rank_icon=github&bg_color=14201a&title_color=a3c9a8&icon_color=7fb685&text_color=d6e2d3&ring_color=8fbc8f&hide_border=true" alt="SahanaSant's GitHub stats" />
+    <img width="287" height="120" src="https://github-stats-extended.vercel.app/api?username=SahanaSant&show_icons=true&rank_icon=github&bg_color=14201a&title_color=a3c9a8&icon_color=7fb685&text_color=d6e2d3&ring_color=8fbc8f&hide_border=true" alt="SahanaSant's GitHub stats" />
   </a>
-  <a href="https://github.com/stats-organization/github-stats-extended">
-    <img width="300" height="125" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SahanaSant&layout=compact&langs_count=8&card_width=467&bg_color=14201a&title_color=a3c9a8&text_color=d6e2d3&hide_border=true" alt="Top languages" />
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
+    <img width="305" height="120" src="https://streak-stats.demolab.com?user=SahanaSant&background=14201a&ring=8fbc8f&fire=a3c9a8&currStreakNum=d6e2d3&sideNums=d6e2d3&currStreakLabel=a3c9a8&sideLabels=a3c9a8&dates=8fa89a&stroke=2e4a3a&hide_border=true" alt="SahanaSant's GitHub streak" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-    <img width="318" height="125" src="https://streak-stats.demolab.com?user=SahanaSant&background=14201a&ring=8fbc8f&fire=a3c9a8&currStreakNum=d6e2d3&sideNums=d6e2d3&currStreakLabel=a3c9a8&sideLabels=a3c9a8&dates=8fa89a&stroke=2e4a3a&hide_border=true" alt="SahanaSant's GitHub streak" />
-  </a>
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="SahanaSant's 3D contribution graph" />
 </p>
 
 <img src="sources/caterpillar.png" width="400" align="left" />
@@ -39,10 +37,6 @@
 
 <br><br>
 <br clear="left" />
-
-<p align="center">
-  <img src="profile-3d-contrib/profile-night-green.svg" width="620" alt="SahanaSant's 3D contribution graph" />
-</p>
 
 ### 🎧 currently
 
