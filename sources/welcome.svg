@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" width="520" height="120" role="img" aria-label="Hi, I’m Sahana! Welcome to my profile :3">
 <style>
-.g{fill:#fff;opacity:0;animation:type .02s linear both}
+.g{fill:#5c874e;opacity:0;animation:type .02s linear both}
 @keyframes type{from{opacity:0}to{opacity:1}}
-.c{fill:#fff;opacity:0;animation-name:on;animation-timing-function:linear;animation-fill-mode:none}
+.c{fill:#5c874e;opacity:0;animation-name:on;animation-timing-function:linear;animation-fill-mode:none}
 @keyframes on{from{opacity:1}to{opacity:1}}
 .wait{animation-name:waitblink}
 @keyframes waitblink{0%,49%{opacity:1}50%,100%{opacity:0}}
