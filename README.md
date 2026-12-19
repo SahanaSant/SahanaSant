@@ -1,7 +1,7 @@
 
 <br><br>
 <p align="center">
-  <img src="sources/welcome.svg" width="520" alt="Hi, I’m Sahana! Welcome to my profile :3" />
+  <img src="sources/welcome.svg" width="920" alt="Hi, I’m Sahana! Welcome to my profile :3" />
 </p>
 
 <br>
@@ -48,4 +48,4 @@ outside of electronics, i really like graphic design, art, games, reading, fitne
 
 ### 🎧 currently
 
-currently in school, perchance building something (☞ ͡° ͜ʖ ͡°)☞
+currently in school, cooking up a chip and teaching it how to remember things (☞ ͡° ͜ʖ ͡°)☞
