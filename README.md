@@ -15,6 +15,12 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
+    <img width="318" height="125" src="https://streak-stats.demolab.com?user=SahanaSant&background=14201a&ring=8fbc8f&fire=a3c9a8&currStreakNum=d6e2d3&sideNums=d6e2d3&currStreakLabel=a3c9a8&sideLabels=a3c9a8&dates=8fa89a&stroke=2e4a3a&hide_border=true" alt="SahanaSant's GitHub streak" />
+  </a>
+</p>
+
 <img src="sources/caterpillar.png" width="400" align="left" />
 
 <br><br>
@@ -33,6 +39,10 @@
 
 <br><br>
 <br clear="left" />
+
+<p align="center">
+  <img src="profile-3d-contrib/profile-night-green.svg" width="620" alt="SahanaSant's 3D contribution graph" />
+</p>
 
 ### 🎧 currently
 
