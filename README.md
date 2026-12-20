@@ -42,7 +42,7 @@
 
 hello! I am an ee student at UCalgary. i am very interested in R&D across any industries, especially industrial automation.
 
-i've dabbled in chip design + verification with Schulich on Chip, PCB design, embedded systems, and I&C consulting engineering at my former coop at Hatch.
+i've dabbled in chip design + verification with Schulich on Chip, PCB design, embedded systems, and I&C consulting engineering for lng/hydro/midstream brownfield projects at my former coop at Hatch.
 
 outside of electronics, i really like graphic design, art, games, reading, fitness, and music! i am an avid hobby collector and love expressing my creativity and taste in different ways (see: this whole readme lol). always down to connect with people who like building things ✿
 
